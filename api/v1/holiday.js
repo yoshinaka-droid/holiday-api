@@ -17,7 +17,7 @@ export default function handler(req, res) {
   res.status(200).json({
     date: date,
     isHoliday: !!holidayName,
-    holidayName: holidayName || null
+    holidayName: holidayName ? holidayName[0].name : null
   });
 
 }
